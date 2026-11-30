@@ -94,6 +94,12 @@ public class Test {
         HashMap.main(args);
         /*Hash map data structure */
 
+        ShellSort.main(args);
+        /*Shell sort sorting algorithm */
+
+        RadixSort.main(args);
+        /*Radix sort sorting algorithm */
+
         return true;
     }
 }
